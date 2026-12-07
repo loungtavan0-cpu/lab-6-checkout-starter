@@ -60,7 +60,7 @@ function OrderSummary({ order, onBackToShop }) {
       <p>my email is: <strong>{mockOrder.customer.email}</strong></p> */}
 
       <ul className="cart-list">
-        {mockOrder.items.map((item) => (
+        {items.map((item) => (
           <li key={item.id} className="cart-item">
           <span className="emoji">{item.emoji}</span>
           <div className="info">
